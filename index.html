@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e2eecf" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#14211f" media="(prefers-color-scheme:dark)">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icone-180.png">
+<meta name="apple-mobile-web-app-title" content="Torrents">
+<meta name="robots" content="noindex">
+<title>Torrents à truites</title>
+  <script type="module" crossorigin src="./assets/index-B7IFOZYZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D6VdHKbj.css">
+</head>
+<body>
+<div id="carte" role="application" aria-label="Carte des torrents"></div>
+<form id="recherche" role="search">
+  <input id="q" type="search" placeholder="Rivière, commune, lieu" aria-label="Chercher une rivière, une commune ou un lieu" autocomplete="off" enterkeyhint="search">
+  <button aria-label="Chercher" data-icone="loupe"></button>
+</form>
+<p id="saison"></p>
+<div id="viseur" hidden aria-hidden="true"></div>
+<div id="barre">
+  <button id="menu" aria-label="Liste des endroits" aria-expanded="false" data-icone="menu"></button>
+  <div id="outils" role="toolbar" aria-label="Outils de la carte">
+    <button id="photo" aria-label="Photo aérienne" aria-pressed="false" data-icone="photo"></button>
+    <button id="relief" aria-label="Carte de rando détaillée" aria-pressed="false" data-icone="relief"></button>
+    <button id="ici" aria-label="Me situer" aria-pressed="false" data-icone="ici"></button>
+    <button id="ajoute" aria-label="Ajouter un repère" data-icone="repere"></button>
+    <button id="truites" aria-label="Truites attestées seulement" aria-pressed="false" data-icone="truite"></button>
+  </div>
+</div>
+<div id="message" role="status" aria-live="polite"></div>
+<section id="panneau" aria-label="Détails"><button id="poignee" aria-label="Agrandir ou réduire le panneau"><i></i></button><div id="contenu"></div></section>
+<div id="mention">© IGN · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© les contributeurs d’OpenStreetMap</a></div>
+</body>
+</html>
